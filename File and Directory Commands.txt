@@ -1,0 +1,14 @@
+pwd
+ls
+ls -l
+mkdir test
+cd test
+touch file.txt
+echo "Hello Linux" > file.txt
+cat file.txt
+cp file.txt copy.txt
+mv copy.txt newfile.txt
+mkdir demo
+rmdir demo
+rm newfile.txt
+cd ..

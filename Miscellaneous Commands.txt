@@ -1,0 +1,13 @@
+date
+cal
+who
+whoami
+echo "Hello World"
+clear
+history
+wc file.txt
+sort file.txt
+grep "Hello" file.txt
+find . -name "file.txt"
+head file.txt
+tail file.txt
