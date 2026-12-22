@@ -1,0 +1,6 @@
+ls -l
+chmod u+x file.txt
+chmod 755 file.txt
+chmod 644 file.txt
+umask
+sudo chown $USER file.txt

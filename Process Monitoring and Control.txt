@@ -1,0 +1,9 @@
+ps
+ps -ef
+top
+sleep 100 &
+jobs
+fg
+
+to terminate a process:
+kill PID
